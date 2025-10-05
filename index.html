@@ -3,12 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Fotogram</title>
     <link rel="stylesheet" href="style.css">
     <link rel="icon" type="image/x-icon" href="/img/favicon.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Economica:ital,wght@0,400;0,700;1,400;1,700&family=Figtree:ital,wght@0,300..900;1,300..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Raleway:ital,wght@0,100..900;1,100..900&family=Viga&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://fontawesome.com/icons/arrow-left?f=classic&s=solid">
 </head>
 <body>
     <header>
@@ -17,49 +18,307 @@
     </header>
     <main>
         <h1>Your personal photo album</h1>
-        <!-- #region -->
-        <div>
-        <button>
-            <img class="img1" src="./img/barley-9642413_1920.jpg" alt="">
-        </button>
-        <button>
-            <img class="img1" src="./img/by-9827953_1920.jpg" alt="">
-        </button>
-        <button>
-            <img class="img1" src="./img/canyon-9765223_1920.jpg" alt="">
-        </button>
-        <button>
-            <img class="img1" src="./img/cat-9421720_1920.jpg" alt="">
-        </button>
-        <button>
-            <img class="img1" src="./img/fir-9811227_1920.jpg" alt="">
-        </button>
-        <button>
-            <img class="img1" src="./img/flower-5134415_1920.jpg" alt="">
-        </button>
-        <button>
-            <img class="img1" src="./img/gerbera-9665515_1920.jpg" alt="">
-        </button>
-        <button>
-            <img class="img1" src="./img/pine-cones-9855502_1920.jpg" alt="">
-        </button>
-        <button>
-            <img class="img1" src="./img/pumpkin-9830952_1920.jpg" alt="">
-        </button>
-        <button>
-            <img class="img1" src="./img/tulip-9731873_1920.jpg" alt="">
-        </button>
-        <button>
-            <img class="img1" src="./img/waterfall-9828788_1920.jpg" alt="">
-        </button>
-        <button>
-            <img class="img1" src="./img/winding-path-9840681_1920.jpg" alt="">
-        </button>
-        </div>
+        <!-- #region1 -->
+        <div class="responsive">
+            
+        <button class="dialog-direction" onclick="openDialog()">
+            <img class="thumbnail" src="./img/pic1.jpg" alt="">
+            </button>
+            <dialog class="dialog" id="dialog-open">
+                <header class="dialog-header">
+                    <span class="font">pic1</span>
+                   <button onclick="closeDialog()" class="close-btn" type="submit"></button>
+                </header>
+            <section class="dialog-section">
+                <img id="dialog-img" class="dialog-pic" src="" alt="">
+            </section>
+
+            <footer class="dialog-footer">
+                <button onclick="prevPic()" class="btn-icon-left">
+
+                </button>
+                <button onclick="nextPic()" class="btn-icon-right">
+                </button>
+
+            </footer>
+        </dialog>
         <!-- #endregion -->
+
+        
+        <!-- #region2 -->
+        <button class="dialog-direction" onclick="openDialog()">
+            <img class="thumbnail" src="./img/pic2.jpg" alt="">
+        </button>
+        <dialog class="dialog" id="dialog-open">
+                <header class="dialog-header">
+                    <span class="font">pic2</span>
+                   <button onclick="closeDialog()" class="close-btn" type="submit"></button>
+                </header>
+            <section class="dialog-section">
+                <img id="dialog-img" class="dialog-pic" src="" alt="">
+            </section>
+
+            <footer class="dialog-footer">
+                <button class="btn-icon-left">
+
+                </button>
+                <button class="btn-icon-right">
+                </button>
+
+            </footer>
+        </dialog>
+        <!-- #endregion -->
+
+        <!-- #region3 -->
+        <button class="dialog-direction" onclick="openDialog()">
+            <img class="thumbnail" src="./img/pic3.jpg" alt="">
+        </button>
+        <dialog class="dialog" id="dialog-open">
+                <header class="dialog-header">
+                    <span class="font">pic3</span>
+                   <button onclick="closeDialog()" class="close-btn" type="submit"></button>
+                </header>
+            <section class="dialog-section">
+                <img id="dialog-img" class="dialog-pic" src="" alt="">
+            </section>
+
+            <footer class="dialog-footer">
+                <button class="btn-icon-left">
+
+                </button>
+                <button class="btn-icon-right">
+                </button>
+
+            </footer>
+        </dialog>
+
+        <!-- #endregion -->
+
+        <!-- #region4 -->
+        <button class="dialog-direction" onclick="openDialog()">
+            <img class="thumbnail" src="./img/pic4.jpg" alt="">
+        </button>
+        <dialog class="dialog" id="dialog-open">
+                <header class="dialog-header">
+                    <span class="font">pic4</span>
+                   <button onclick="closeDialog()" class="close-btn" type="submit"></button>
+                </header>
+            <section class="dialog-section">
+                <img id="dialog-img" class="dialog-pic" src="" alt="">
+            </section>
+
+            <footer class="dialog-footer">
+                <button class="btn-icon-left">
+
+                </button>
+                <button class="btn-icon-right">
+                </button>
+
+            </footer>
+        </dialog>
+        <!-- #endregion -->
+
+        <!-- #region5 -->
+        <button class="dialog-direction" onclick="openDialog()">
+            <img class="thumbnail" src="./img/pic5.jpg" alt="">
+        </button>
+        <dialog class="dialog" id="dialog-open">
+                <header class="dialog-header">
+                    <span class="font">pic5</span>
+                   <button onclick="closeDialog()" class="close-btn" type="submit"></button>
+                </header>
+            <section class="dialog-section">
+                <img id="dialog-img" class="dialog-pic" src="" alt="">
+            </section>
+
+            <footer class="dialog-footer">
+                <button class="btn-icon-left">
+
+                </button>
+                <button class="btn-icon-right">
+                </button>
+
+            </footer>
+        </dialog>
+        <!-- #endregion -->
+
+        <!-- #region6 -->
+        <button class="dialog-direction" onclick="openDialog()">
+            <img class="thumbnail" src="./img/pic6.jpg" alt="">
+        </button>
+        <dialog class="dialog" id="dialog-open">
+                <header class="dialog-header">
+                    <span class="font">pic6</span>
+                   <button onclick="closeDialog()" class="close-btn" type="submit"></button>
+                </header>
+            <section class="dialog-section">
+                <img id="dialog-img" class="dialog-pic" src="" alt="">
+            </section>
+
+            <footer class="dialog-footer">
+                <button class="btn-icon-left">
+
+                </button>
+                <button class="btn-icon-right">
+                </button>
+
+            </footer>
+        </dialog>
+        <!-- #endregion -->
+
+        <!-- #region7 -->
+        <button class="dialog-direction" onclick="openDialog()">
+            <img class="thumbnail" src="./img/pic7.jpg" alt="">
+        </button>
+        <dialog class="dialog" id="dialog-open">
+                <header class="dialog-header">
+                    <span class="font">pic7</span>
+                   <button onclick="closeDialog()" class="close-btn" type="submit"></button>
+                </header>
+            <section class="dialog-section">
+                <img id="dialog-img" class="dialog-pic" src="" alt="">
+            </section>
+
+            <footer class="dialog-footer">
+                <button class="btn-icon-left">
+
+                </button>
+                <button class="btn-icon-right">
+                </button>
+
+            </footer>
+        </dialog>
+        <!-- #endregion -->
+
+        <!-- #region8 -->
+        <button class="dialog-direction" onclick="openDialog()">
+            <img class="thumbnail" src="./img/pic8.jpg" alt="">
+        </button>
+        <dialog class="dialog" id="dialog-open">
+                <header class="dialog-header">
+                    <span class="font">pic8</span>
+                   <button onclick="closeDialog()" class="close-btn" type="submit"></button>
+                </header>
+            <section class="dialog-section">
+                <img id="dialog-img" class="dialog-pic" src="" alt="">
+            </section>
+
+            <footer class="dialog-footer">
+                <button class="btn-icon-left">
+
+                </button>
+                <button class="btn-icon-right">
+                </button>
+
+            </footer>
+        </dialog>
+        <!-- #endregion -->
+
+        <!-- #region9 -->
+        <button class="dialog-direction" onclick="openDialog()">
+            <img class="thumbnail" src="./img/pic9.jpg" alt="">
+        </button>
+        <dialog class="dialog" id="dialog-open">
+                <header class="dialog-header">
+                    <span class="font">pic9</span>
+                   <button onclick="closeDialog()" class="close-btn" type="submit"></button>
+                </header>
+            <section class="dialog-section">
+                <img id="dialog-img" class="dialog-pic" src="" alt="">
+            </section>
+
+            <footer class="dialog-footer">
+                <button class="btn-icon-left">
+
+                </button>
+                <button class="btn-icon-right">
+                </button>
+
+            </footer>
+        </dialog>
+        <!-- #endregion -->
+
+        <!-- #region10 -->
+        <button class="dialog-direction" onclick="openDialog()">
+            <img class="thumbnail" src="./img/pic10.jpg" alt="">
+        </button>
+        <dialog class="dialog" id="dialog-open">
+                <header class="dialog-header">
+                    <span class="font">pic10</span>
+                   <button onclick="closeDialog()" class="close-btn" type="submit"></button>
+                </header>
+            <section class="dialog-section">
+                <img id="dialog-img" class="dialog-pic" src="" alt="">
+            </section>
+
+            <footer class="dialog-footer">
+                <button class="btn-icon-left">
+
+                </button>
+                <button class="btn-icon-right">
+                </button>
+
+            </footer>
+        </dialog>
+        <!-- #endregion -->
+
+        <!-- #region11 -->
+        <button class="dialog-direction" onclick="openDialog()">
+            <img class="thumbnail" src="./img/pic11.jpg" alt="">
+        </button>
+        <dialog class="dialog" id="dialog-open">
+                <header class="dialog-header">
+                    <span class="font">pic11</span>
+                   <button onclick="closeDialog()" class="close-btn" type="submit"></button>
+                </header>
+            <section class="dialog-section">
+                <img id="dialog-img" class="dialog-pic" src="" alt="">
+            </section>
+
+            <footer class="dialog-footer">
+                <button class="btn-icon-left">
+
+                </button>
+                <button class="btn-icon-right">
+                </button>
+
+            </footer>
+        </dialog>
+        <!-- #endregion -->
+
+        <!-- #region12 -->
+        <button class="dialog-direction" onclick="openDialog()">
+            <img class="thumbnail" src="./img/pic12.jpg" alt="">
+        </button>
+        <dialog class="dialog" id="dialog-open">
+                <header class="dialog-header">
+                    <span class="font">pic12</span>
+                   <button onclick="closeDialog()" class="close-btn" type="submit"></button>
+                </header>
+            <section class="dialog-section">
+                <img id="dialog-img" class="dialog-pic" src="" alt="">
+            </section>
+
+            <footer class="dialog-footer">
+                <button class="btn-icon-left">
+
+                </button>
+                <button class="btn-icon-right">
+                </button>
+
+            </footer>
+        </dialog>
+        <!-- #endregion -->
+        </div>
+
+        
+         
     </main>
-    <footer>
-        <img class="da_logo" src="./img/da_logo.png" alt="">
+    
+
+    
+    <footer class="footer">
+        <img class="da_logo" src="./img/da_footer_logo.png" alt="">
         <span class="da_text">©2023 Developer Akademie GmbH</span>
     </footer>
     <script src="logic.js"></script>
