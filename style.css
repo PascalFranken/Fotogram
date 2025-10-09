@@ -19,7 +19,6 @@ header{
 main{
     display:flex;
     flex-direction: column;
-    align-items: center;
     background-color: rgb(5,23,30);
     height: 695px;
     width: 100%;
@@ -34,14 +33,13 @@ main{
     }
 }
 
-h1{
+#headlinetext{
     font-family: "Figtree", sans-serif;
     font-size: 60px;
     color: whitesmoke;
     padding-top: 100px;
+    text-align: center;
 }
-
-
 
 .fotogram_logo{
     padding-left: 100px;
@@ -49,13 +47,13 @@ h1{
     height: 70px;
 }
 
-div{
+#myGallery{
     display:flex;
-    align-items: center;
+    justify-content: center;
     width: 100%;
-    height: auto;
+    height: 100dvh;
     gap: 10px;
-    padding-top: 100px;
+    padding-top: 120px;
     padding-left: 100px;
     padding-right: 100px;
 }
@@ -67,24 +65,19 @@ div{
     }
 
 }
-button{
+
+.myGalleryDesign{
     width: 110px;
     min-width: 110px;
     height: 110px;
     border-radius: 15px;
+    
 }
 
-button:hover{
+.button:hover{
     cursor: pointer;
     border-color: rgb(2, 120, 255);
     border-width: 5px;
-}
-
-.thumbnail{
-    width: 100%;
-    height: 100%;
-    border-radius: 15px;
-    object-fit: cover;
 }
 
 .dialog{
@@ -146,6 +139,7 @@ button:hover{
     font-size: 20px;
     display:flex;
     justify-content: space-between;
+    align-items: center;
 }
 
 .btn-icon-left{
@@ -165,6 +159,12 @@ button:hover{
     color: red;
 }
 
+.counter{
+    font-family: "Raleway", sans-serif;
+    font-weight: 600;
+    color: whitesmoke;
+}
+
 .btn-icon-right{
     width: 60px;
     height: 60px;
@@ -172,7 +172,7 @@ button:hover{
     border-radius: 50px;
 }
 
-.btn-icon-right::before{
+.btn-icon-right::after{
     content: "→";
     font-size: 50px;
     color: red;
