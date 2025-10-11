@@ -6,21 +6,30 @@
     text-decoration: none;
     scroll-behavior: smooth;
 }
-
+/* #region */
 header{
     background-color: rgb(8,32,41);
     width: 100%;
     height: 100px;
     display:flex;
-    align-items: center;
-    
+    align-items: center;   
 }
 
+@media(max-width: 510px){
+    header{
+        display:flex;
+        justify-content: center;
+        padding-left: 0px;
+}
+}
+/* #endregion */
+
+/* #region */
 main{
     display:flex;
     flex-direction: column;
     background-color: rgb(5,23,30);
-    height: 695px;
+    min-height: auto;
     width: 100%;
 }
 
@@ -32,7 +41,9 @@ main{
         padding-right: 50px;
     }
 }
+/* #endregion */
 
+/* #region */
 #headlinetext{
     font-family: "Figtree", sans-serif;
     font-size: 60px;
@@ -41,53 +52,103 @@ main{
     text-align: center;
 }
 
+@media(max-width: 370px){
+    #headlinetext{
+        font-size: 40px;
+    }
+}
+/* #endregion */
+
+/* #region */
 .fotogram_logo{
     padding-left: 100px;
     width: 400px;
     height: 70px;
 }
 
+@media(max-width: 510px){
+    .fotogram_logo{
+    padding-left: 0px;
+    width: 300px;
+    height: 70px;
+}
+}
+
+@media(max-width: 370px){
+    .fotogram_logo{
+    width: 200px;
+    height: 50px;
+}
+}
+/* #endregion */
+
+/* #region */
 #myGallery{
     display:flex;
     justify-content: center;
     width: 100%;
-    height: 100dvh;
+    height: auto;
     gap: 10px;
     padding-top: 120px;
     padding-left: 100px;
     padding-right: 100px;
+    padding-bottom: 293px;
 }
 
-@media(max-width: 1540px){
-    .responsive{
+@media(max-width: 1388px){
+    #myGallery{
         flex-wrap: wrap;
-        justify-content: center;
+        padding-bottom: 173px;
     }
-
 }
+/* #endregion */
 
+/* #region */
 .myGalleryDesign{
     width: 110px;
     min-width: 110px;
     height: 110px;
-    border-radius: 15px;
-    
+    border-radius: 15px ;    
 }
 
-.button:hover{
+.myGalleryDesign:hover{
     cursor: pointer;
-    border-color: rgb(2, 120, 255);
-    border-width: 5px;
+    border: 5px solid rgb(2, 120, 255);
 }
+/* #endregion */
 
+/* #region */
 .dialog{
     margin: auto;
     height: 650px;
     width: 500px;
     border-radius: 25px;
-    background-color: #0D3240;
+    border-width: 0px;
+    background-color: #0D3240;   
 }
 
+@media(max-width: 580px){
+    .dialog{
+    height: 550px;
+    width: 400px;
+    }
+}
+
+@media(max-width: 480px){
+    .dialog{
+    height: 400px;
+    width: 250px;
+    }
+}
+
+/* .dialog::backdrop{
+    width: 100%;
+    height: 100dvh;
+    background-color: rgba(0,0,0,0.5);
+} */
+/* #endregion */
+
+/* #region */
 .dialog-header{
     padding-left: 30px;
     padding-right: 30px;
@@ -108,7 +169,8 @@ main{
     width: 30px;
     height: 30px;
     background-color: #0D3240;
-    /* border-color: #0D3240; */
+    border-width: 0px;
+    border-radius: 50px;
 }
 
 .close-btn::before{
@@ -119,38 +181,91 @@ main{
 .close-btn:hover{
     background-color: darkred;
 }
+/* #endregion */
 
+/* #region */
 .dialog-section{
-    height: 460px;
+    height: auto;
     display:flex;
     justify-content: center;
     align-items: center;
+    padding-left: 30px;
+    padding-right: 30px;
+    padding-top: 85px;
+    padding-bottom: 100px;
+    
+}
+
+@media(max-width: 580px){
+    .dialog-section{
+        padding-top: 80px;
+        padding-bottom: 70px;
+    }
+}
+
+@media(max-width: 480px){
+    .dialog-section{
+        padding-top: 50px;
+        padding-bottom: 40px;
+    }
 }
 
 .dialog-pic{
-    height: 250px;
-    width: 430px;
+    height: auto;
+    width: 100%;
+}
+/* #endregion */
+
+/* #region */
+@media(max-width: 580px){
+    .dialog-footer{
+    padding-top: 20px;
+       
+}
 }
 
-.dialog-footer{
-    padding-left: 80px;
-    padding-right: 80px;
-    height: 80px;  
-    font-size: 20px;
+.button-positioning{
     display:flex;
     justify-content: space-between;
     align-items: center;
+    padding-left: 70px;
+    padding-right: 70px;   
+    height: 80px;  
+    font-size: 20px;
+    
 }
 
+@media(max-width: 580px){
+    .button-positioning{
+    height: 70px;    
+}
+}
+
+@media(max-width: 480px){
+    .button-positioning{
+    padding-left: 20px;
+    padding-right: 20px;  
+    height: 75px;    
+}
+} 
 .btn-icon-left{
     width: 60px;
     height: 60px;
     background-color: #1F2123;
     border-radius: 50px;
+    border-width: 0px;
+}
+
+@media(max-width: 580px){
+    .btn-icon-left{
+    width: 40px;
+    height: 40px;
+}
 }
 
 .btn-icon-left:hover{
     background-color: darkred;
+    cursor: pointer;
 }
 
 .btn-icon-left::before{
@@ -158,6 +273,11 @@ main{
     font-size: 50px;
     color: red;
 }
+
+@media(max-width: 580px){
+    .btn-icon-left::before{
+    font-size: 30px;
+}}
 
 .counter{
     font-family: "Raleway", sans-serif;
@@ -170,6 +290,14 @@ main{
     height: 60px;
     background-color: #1F2123;
     border-radius: 50px;
+    border-width: 0px;
+}
+
+@media(max-width: 580px){
+    .btn-icon-right{
+    width: 40px;
+    height: 40px;
+}
 }
 
 .btn-icon-right::after{
@@ -178,10 +306,18 @@ main{
     color: red;
 }
 
+@media(max-width: 580px){
+    .btn-icon-right::after{
+    font-size: 30px;
+}}
+
 .btn-icon-right:hover{
     background-color: darkred;
+    cursor: pointer;
 }
+/* #endregion */
 
+/* #region */
 .footer{
     display:flex;
     flex-direction: column;
@@ -201,3 +337,4 @@ main{
     color: whitesmoke;
     font-family: "Figtree", sans-serif;
 }
+/* #endregion */

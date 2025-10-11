@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,54 +8,59 @@
     <link rel="stylesheet" href="style.css">
     <link rel="icon" type="image/x-icon" href="/img/favicon.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Economica:ital,wght@0,400;0,700;1,400;1,700&family=Figtree:ital,wght@0,300..900;1,300..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Raleway:ital,wght@0,100..900;1,100..900&family=Viga&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Economica:ital,wght@0,400;0,700;1,400;1,700&family=Figtree:ital,wght@0,300..900;1,300..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Raleway:ital,wght@0,100..900;1,100..900&family=Viga&display=swap"
+        rel="stylesheet">
 </head>
+
 <body onload="addpicture()">
     <header>
-        
+
         <img class="fotogram_logo" src="./img/Fotogram_Logo.png" alt="">
     </header>
-    <main >
+    <main>
         <h1 id="headlinetext"></h1>
-        <!-- #region1 -->
-        <div id="myGallery" class="myGalleryDesign">
-               </div>
 
-            <dialog class="dialog" id="dialog-open">
-                <header class="dialog-header">
-                    <span class="font">pic1</span>
-                   <button onclick="closeDialog()" class="close-btn" type="submit"></button>
-                </header>
+        <div id="myGallery">
+        </div>
+        <!-- #region -->
+
+        <dialog onclick="eventBubbling(event)" class="dialog" id="dialog-open">
+            <header class="dialog-header">
+                <span class="font">pic1</span>
+                <nav>
+                    <button onclick="closeDialog()" class="close-btn" type="submit"></button>
+                </nav>
+            </header>
             <section class="dialog-section">
                 <img id="dialog-img" class="dialog-pic" src="" alt="">
             </section>
 
             <footer class="dialog-footer">
-                <button onclick="prevPic()" class="btn-icon-left">
+                <nav class="button-positioning">
+                    <button onclick="prevPic()" class="btn-icon-left">
 
-                </button>
-                <p id="counter" class="counter"></p>
-                <button onclick="nextPic()" class="btn-icon-right">
-                </button>
-
+                    </button>
+                    <p id="counter" class="counter"></p>
+                    <button onclick="nextPic()" class="btn-icon-right">
+                    </button>
+                </nav>
             </footer>
         </dialog>
+
         <!-- #endregion -->
 
-        
-
-        
-         
     </main>
-    
 
-    <!-- #region -->
     <footer class="footer">
         <img class="da_logo" src="./img/da_footer_logo.png" alt="">
         <span class="da_text">©2023 Developer Akademie GmbH</span>
     </footer>
-    <!-- #endregion -->
+
     <script src="logic.js"></script>
 </body>
+
 </html>
+
+
