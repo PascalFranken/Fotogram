@@ -24,9 +24,16 @@
 
         <div id="myGallery">
         </div>
-        <!-- #region -->
 
-        <dialog onclick="eventBubbling(event)" class="dialog" id="dialog-open">
+    </main>
+
+    <footer class="footer">
+        <img class="da_logo" src="./img/da_footer_logo.png" alt="">
+        <span class="da_text">©2023 Developer Akademie GmbH</span>
+    </footer>
+<!-- #region dialog -->
+    <dialog id="dialog" onclick="closeDialog()">
+        <div onclick="bubblingProtection(event) ">
             <header class="dialog-header">
                 <span class="font">pic1</span>
                 <nav>
@@ -47,17 +54,9 @@
                     </button>
                 </nav>
             </footer>
+            </div>
         </dialog>
-
-        <!-- #endregion -->
-
-    </main>
-
-    <footer class="footer">
-        <img class="da_logo" src="./img/da_footer_logo.png" alt="">
-        <span class="da_text">©2023 Developer Akademie GmbH</span>
-    </footer>
-
+<!-- #endregion -->
     <script src="logic.js"></script>
 </body>
 

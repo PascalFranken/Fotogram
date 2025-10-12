@@ -4,7 +4,7 @@ const  picList = [
     {src: "./img/Flower.jpg", url: ("https://cdn.pixabay.com/photo/2020/05/05/18/33/flower-5134415_1280.jpg"), title:"Flower", alt:"Yellow flower with water drops on the petals"},
     {src: "./img/Flower_2.jpg", url: ("https://cdn.pixabay.com/photo/2025/06/17/15/59/gerbera-9665515_1280.jpg"), title:"Flower_2", alt:"Close-up of red flower petals with fine details"},
     {src: "./img/Flower_3.jpg", url: ("https://cdn.pixabay.com/photo/2025/07/24/04/44/tulip-9731873_1280.jpg"), title:"Flower_3", alt:"Close-up of yellow tulips in a field"},
-    {src: "./img/Pine_Cones.jpg", url: ("https://cdn.pixabay.com/photo/2025/09/25/17/56/pine-cones-9855502_1280.jpg"), title:"Pine_Cones", alt:"A close-up of a pine cone is the central focus"},
+    {src: "./img/Pinecones.jpg", url: ("https://cdn.pixabay.com/photo/2025/09/25/17/56/pine-cones-9855502_1280.jpg"), title:"Pinecones", alt:"A close-up of a pine cone is the central focus"},
     {src: "./img/Pumpkin.jpg", url: ("https://cdn.pixabay.com/photo/2025/09/12/18/36/pumpkin-9830952_1280.jpg"), title:"Pumpkin", alt:"A variety of colorful gourds are piled together in this image"},
     {src: "./img/Wheat.jpg", url: ("https://cdn.pixabay.com/photo/2025/06/05/08/03/barley-9642413_1280.jpg"), title:"Wheat", alt:"Spikes of wheat are captured in a close-up, black-and-white photo"},
     {src: "./img/Wood.jpg", url: ("https://cdn.pixabay.com/photo/2025/09/11/10/15/by-9827953_1280.jpg"), title:"Wood", alt:"Stack of cut firewood logs with visible bark and wood grain, arranged horizontally"},
@@ -12,7 +12,7 @@ const  picList = [
 ]
 
 let currentIndex = 0;
-const dialog = document.getElementById("dialog-open");
+const dialog = document.getElementById("dialog");
 
 
 function headline() {
@@ -27,21 +27,23 @@ function addpicture() {
     const myGallery = document.getElementById("myGallery");
 
     for(let i = 0; i < picList.length; i++){
-        myGallery.innerHTML += getImagesHTML(picList[i],i);
+        myGallery.innerHTML += getImagesHTML(picList[i],i,);
     }
 }
 
-function getImagesHTML(img, index) {
+function getImagesHTML(img, index,) {
     return `
+    <button onclick="openDialog(${index})" type="button">
     <img class="myGalleryDesign" 
     src="${img.src}" 
     alt="${img.alt}"
-    onclick="openDialog(${index})">`;
+    onclick="openDialog(${index})">
+    </button>`;
 }
 
 function openDialog(index) {
     currentIndex = index;
-    const dialog = document.getElementById("dialog-open");
+    const dialog = document.getElementById("dialog");
     const dialogImage = document.getElementById("dialog-img");
     const dialogTitle = dialog.querySelector(".font")
     dialogImage.src = picList[index].src;
@@ -51,7 +53,8 @@ function openDialog(index) {
 }
 
 function closeDialog() {
-    const dialog = document.getElementById("dialog-open");
+    const dialog = document.getElementById("dialog");
+    
     dialog.close()
 }
 function prevPic() {
@@ -81,10 +84,10 @@ function updateDialogInfo() {
     counter.textContent = `${currentIndex + 1} / ${picList.length}`;
 }
 
-function eventBubbling(event){
-    if (dialog.open && !dialog.contains(event.target)) {
-        dialog.close();
-    }
-};
+function bubblingProtection(event){
+    event.stopPropagation();
+}
+
+
 
 
